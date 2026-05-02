@@ -1,0 +1,87 @@
+        
+body{
+    background-color: var(--bg-color);   
+}
+:root{
+    --bg-color:#000000;
+    --text-color:#ffffff;
+    --main-color:#ef7d1f;
+}
+.content{
+    background-color:var(--text-color);
+    width: 400px;
+    margin: auto;
+    margin-top: 100px;
+           border-radius: 9px;
+           border-style: groove;
+        }
+        .title{
+            text-align: center;
+            padding-top: 10px;
+            font: bold;
+            font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serifs;
+        }
+        label{
+            display: block;
+            margin-left: 25px;
+            padding: 0px;
+        }
+        
+        .user-input{
+            width: 80%;
+            padding: 12px;
+            margin:2px 25px ;
+            margin-bottom: 15px;
+            border-radius:8px;
+            border: 1px solid grey;
+        }
+        .user-input:hover{
+            background-color: rgb(135, 216, 226);
+        }
+        .checkbox-group{
+           margin: 2px 25px;
+        }
+        .checkbox-group span{
+            color:#ef7d1f;
+        }
+        
+        .register-btn{
+            width: 80%;
+            margin: 1px 35px;
+            border: none;
+            background-color: #f08126; 
+            filter: drop-shadow(16px 16px 20px #ef7b1d);
+            color: var(--text-color);
+            padding: 10px;
+            border-radius: 8px;
+            margin-top: 12px;
+        }
+        .register-btn:hover{
+            background: #b3580e;
+            transform: scale(1.1);
+            transition: 0.5s;
+            
+        }
+        .footer-text{
+            text-align: center;
+            padding-top: 10px;
+            padding-bottom: 60px;
+        }
+        .footer-text span{
+            color: #ef7d1f;
+        }
+        a{
+            text-decoration: none;
+        }
+        .btn{
+            background-color: #f0812670; 
+            filter: drop-shadow(16px 16px 20px #ef7b1d);
+            padding: 0.7rem 1.4rem;
+            color: var(--text-color);
+            font-weight: 400;
+            border-radius: 10px;
+        }
+        .btn:hover{
+            background-color: var(--main-color);
+            color: #000000;
+        }

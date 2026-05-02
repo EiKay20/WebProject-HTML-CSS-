@@ -1,0 +1,74 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+:root{
+    --main-color:#2dbbab;
+    --text-color:#ffffff;
+    --bg-color:#000000;
+}
+body{
+    background-color: var(--bg-color);
+   
+}
+.content{
+   background-color: var(--text-color);
+   width: 400px;
+   margin: auto;
+   margin-top: 100px;
+   padding-left: 10px;
+   border-radius: 9px;
+   border-style: groove;
+}
+.title{
+    text-align: center;
+    padding-top: 10px;
+    font: bold;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serifs;
+}
+label{
+    display: block;
+    margin-left: 25px;
+    padding: 0px;
+}
+
+.user-input{
+    width: 80%;
+    padding: 12px;
+    margin:2px 25px ;
+    margin-bottom: 15px;
+    border-radius:8px;
+    border: 1px solid grey;
+}
+.user-input:hover{
+    background-color:var(--main-color);
+} 
+.checkbox-group{
+   margin: 2px 25px;
+}
+.checkbox-group span{
+    color:var(--bg-color);
+}
+.register-btn{
+    width: 80%;
+    margin: 1px 35px;
+    border: none;
+    background-color: var(--main-color);
+    color: var(--bg-color);
+    font-weight: 700;
+    padding: 10px;
+    border-radius: 8px;
+    margin-top: 12px;
+}
+.register-btn:hover{
+    background-color:black;
+}
+.footer-text{
+    text-align: center;
+    padding-top: 10px;
+    padding-bottom: 60px;
+}
+.footer-text span{
+    color:var(--bg-color);
+}
